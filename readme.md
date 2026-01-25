@@ -29,14 +29,14 @@ This is the main landing page of the website.
 2. Embedded YouTube tutorial video
 3. Explanation of Full Stack Development concepts
 4. List of Full Stack components:
-  - Frontend
-  - Backend
-  - Database
+            - Frontend
+            - Backend
+            - Database
 5. Table showing technologies used in Full Stack Development
 6. Navigation links to:
-  - Course Registration page
-  - Instagram
-  - YouTube
+            - Course Registration page
+            - Instagram
+            - YouTube
 
 ---
 
