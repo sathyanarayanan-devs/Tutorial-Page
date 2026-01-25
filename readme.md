@@ -7,30 +7,33 @@ The project contains a tutorial landing page and a registration form page, demon
 
 ## 📁 Project Structure
 
+```text
 project-folder/
 │
 ├── index.html # Main tutorial page
 ├── register.html # Course registration page
 └── README.md # Project documentation
-
+```
 
 ---
 
 ## 📄 Pages Overview
 
 ### 🔹 `index.html` – Tutorial Page
+
 This is the main landing page of the website.
 
 **Features:**
-- Heading and introduction for Full Stack Development
-- Embedded YouTube tutorial video
-- Explanation of Full Stack Development concepts
-- List of Full Stack components:
+
+1. Heading and introduction for Full Stack Development
+2. Embedded YouTube tutorial video
+3. Explanation of Full Stack Development concepts
+4. List of Full Stack components:
   - Frontend
   - Backend
   - Database
-- Table showing technologies used in Full Stack Development
-- Navigation links to:
+5. Table showing technologies used in Full Stack Development
+6. Navigation links to:
   - Course Registration page
   - Instagram
   - YouTube
@@ -38,18 +41,21 @@ This is the main landing page of the website.
 ---
 
 ### 🔹 `register.html` – Registration Page
+
 This page contains a simple course registration form.
 
 **Form Fields:**
-- Name
-- Age
-- Gender (Radio buttons)
-- Email
-- Course selection (Dropdown)
-- Resume upload
-- Submit and Reset buttons
+
+1. Name
+2. Age
+3. Gender (Radio buttons)
+4. Email
+5. Course selection (Dropdown)
+6. Resume upload
+7. Submit and Reset buttons
 
 **Navigation:**
+
 - Link back to Home page (`index.html`)
 - Social media links (Instagram & YouTube)
 
@@ -95,6 +101,6 @@ This page contains a simple course registration form.
 
 ## 👨‍💻 Author
 
-**Sathyanarayanan S | Aspiring Full-Stack Development**
-
----
+**Sathyanarayanan S**
+- Aspiring Full-Stack Development
+- GitHub: https://github.com/sathyanarayanan-devs
